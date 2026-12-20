@@ -9,3 +9,7 @@
 Code.gs.registration.txt
 shift-checklist.diff.txt
 ІНСТРУКЦІЯ-розгортання.md
+
+# Форма реєстрації: містить API_TOKEN і ПІБ працівників.
+registration-index-NEW.html
+registration-index.diff.txt
