@@ -1,0 +1,15 @@
+# Робочі файли сесії перевірки коду.
+#
+# Цей репозиторій ПУБЛІЧНИЙ, а ці файли містять секрети й персональні дані:
+#   Code.gs.registration.txt    — API_TOKEN, DASH_PIN, ID таблиць, пошти адмінів
+#   ІНСТРУКЦІЯ-розгортання.md   — ПІБ працівників, посилання на внутрішні таблиці
+#
+# Робочий код бекенда реєстрації лежить у ПРИВАТНОМУ репозиторії
+# YuriyBuz/portal-backend, папка registration/.
+Code.gs.registration.txt
+shift-checklist.diff.txt
+ІНСТРУКЦІЯ-розгортання.md
+
+# Форма реєстрації: містить API_TOKEN і ПІБ працівників.
+registration-index-NEW.html
+registration-index.diff.txt
